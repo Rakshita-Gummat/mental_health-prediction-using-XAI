@@ -62,15 +62,23 @@ Python
 
 Machine Learning -
 Scikit-learn
+
 XGBoost
+
 Explainable AI
+
 SHAP (SHapley Additive Explanations)
 
 Backend -
 
 FastAPI
 Data Analysis
+ 
 Pandas
+
 NumPy
+
 Matplotlib
+
 Seaborn
+
